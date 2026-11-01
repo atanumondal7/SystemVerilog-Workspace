@@ -23,3 +23,5 @@ Each directory inside contains:
 - The RTL
 - A testbench
 - A README for description on the mini-project
+
+Along with that, each mini project in the basics directory has a `run.py` script that executes the entire Questa workflow and logs the transcript of the workflow.
