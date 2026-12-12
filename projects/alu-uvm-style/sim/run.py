@@ -23,10 +23,8 @@ def run_simulation():
     compile_cmd = [
         "vlog",
         "-sv",
-        "alu.sv",
-        "alu_pkg.sv",
-        "alu_if.sv",
-        "alu_tb.sv"
+        "-f",
+        "files.f",
     ]
     run_cmd(compile_cmd)
     
