@@ -25,10 +25,8 @@ def run_simulation():
     compile_cmd = [
         "vlog",
         "-sv",
-        "usr.sv",
-        "usr_pkg.sv",
-        "usr_if.sv",
-        "usr_tb.sv"
+        "-f",
+        "files.f"
     ]
     run_cmd(compile_cmd)
     
