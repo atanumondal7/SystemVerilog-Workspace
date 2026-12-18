@@ -73,7 +73,7 @@ interface alu_if;
   
 endinterface
 
-module tb_alu;
+module alu_cdv_tb;
   
   alu_if ver();
   

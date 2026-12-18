@@ -23,10 +23,8 @@ def run_simulation():
     compile_cmd = [
     "vlog",
     "-sv",
-    "dec.sv",
-    "dec_pkg.sv",
-    "dec_if.sv",
-    "dec_tb.sv"
+    "-f",
+    "files.f"
     ]
     run_cmd(compile_cmd)
     
