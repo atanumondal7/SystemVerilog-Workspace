@@ -15,6 +15,8 @@ Presented in the order I built them. Each project steps up a notch from the one 
 | [`universal-shift-register`](projects/universal-shift-register) | The most interesting of the five: a parameterized sequential USR with a self-checking testbench and a *sampling latency* bug that cost 2 buffer cycles for fixing | Mailboxes, golden reference model, manual coverage (85 bins) | Siemens Questa |
 | [`fifo-buffer`](projects/fifo-buffer) | A parameterized synchronous FIFO where the real challenge was the RTL itself: pointer-based fullness tracking and getting overflow/underflow to behave as pulses, not latches | Subdivided `rtl/`/`testbench/`/`sim/` layout with a `files.f` filelist, mailboxes, golden reference model, manual coverage (9 bins) | Siemens Questa |
 
+Every project in [`projects/`](projects) follows the same layout, with four separate directories for four purposes: `rtl/`, `testbench/`, `sim/` and `docs/`. Each project also contains its own README.
+
 ## Basics
 
 [`basics/`](basics) has the fundamental, gate-level and behavioral exercises from the very beginning of learning HDLs. It consists of adders, a mux, counters, an accumulator built using RCA, a 4 bit ALU with a full CDV testbench, which are mostly plain Verilog along with one SystemVerilog exercise showcasing CDV/CRV that I built before diving deeper into advanced verification methodology.
