@@ -7,7 +7,7 @@ def run_cmd(cmd, check=True):
     print(f"[INFO] Running command: {' '.join(cmd)}")
     result = subprocess.run(cmd, text=True)
     if check and result.returncode != 0:
-        print(f"[ERROR] command failed with return code {result.returncode}")
+        print(f"Error command failed with return code {result.returncode}")
         sys.exit(result.returncode)
         
 def run_simulation():
@@ -25,16 +25,14 @@ def run_simulation():
     compile_cmd = [
         "vlog",
         "-sv",
-        "usr.sv",
-        "usr_pkg.sv",
-        "usr_if.sv",
-        "usr_tb.sv"
+        "-f",
+        "files.f"
     ]
     run_cmd(compile_cmd)
     
     tcl_commands = (
         "vcd file waves.vcd; "
-        "vcd add -r /usr_tb/*; "
+        "vcd add -r /alu_cdv_tb/*; "
         "onbreak {resume}; "
         "onElabError {resume}; "
         "set NoQuitOnFinish 1; "
@@ -45,7 +43,7 @@ def run_simulation():
     vsim_cmd = [
         "vsim",
         "-c",
-        "work.usr_tb",
+        "work.alu_cdv_tb",
         "-l",
         temp_transcript_path,
         "-sv_seed",
