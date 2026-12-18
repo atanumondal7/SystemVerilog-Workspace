@@ -23,10 +23,8 @@ def run_simulation():
     compile_cmd = [
     "vlog",
     "-sv",
-    "prioenc.sv",
-    "prioenc_pkg.sv",
-    "prioenc_if.sv",
-    "prioenc_tb.sv"
+    "-f",
+    "files.f"
     ]
     run_cmd(compile_cmd)
     
