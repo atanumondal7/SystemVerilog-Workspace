@@ -29,7 +29,7 @@ always_comb begin
 
 ctry_ok = (ctry_a == ctry_b);
 postal_ok = (postal_a == postal_b);
-street_a = (street_a == street_b);
+street_ok = (street_a == street_b);
 unit_conflict = (has_unit_a && has_unit_b && (unit_a != unit_b));
 unit_ok = (has_unit_a && has_unit_b && (unit_a == unit_b));
 

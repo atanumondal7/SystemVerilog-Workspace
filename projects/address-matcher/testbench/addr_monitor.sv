@@ -26,6 +26,7 @@ addr_item item;
 forever begin
 @(vif.cb);
 
+item = addr_item::type_id::create("item");
 item.ctry_a = vif.ctry_a;
 item.ctry_b = vif.ctry_b;
 item.postal_a = vif.postal_a;
@@ -39,6 +40,7 @@ item.has_unit_b = vif.has_unit_b;
 
 item.verdict = vif.verdict;
 item.score = vif.score;
+item_collected_port.write(item);
 end
 
 endtask
