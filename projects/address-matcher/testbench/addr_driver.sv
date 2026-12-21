@@ -34,6 +34,7 @@ vif.cb.unit_b <= item.unit_b;
 vif.cb.has_unit_a <= item.has_unit_a;
 vif.cb.has_unit_b <= item.has_unit_b;
 @(vif.cb);
+@(vif.cb);
 seq_item_port.item_done();
 end
 

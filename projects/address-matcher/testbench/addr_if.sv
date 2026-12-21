@@ -1,3 +1,5 @@
+`timescale 1ns/1ps
+
 `ifndef ADDR_INTERFACE_SV
 `define ADDR_INTERFACE_SV
 

@@ -44,7 +44,7 @@ else begin
 exp.verdict = REVIEW;
 end
 
-exp_port.write_exp(exp);
+exp_port.write(exp);
 endfunction
 
 endclass

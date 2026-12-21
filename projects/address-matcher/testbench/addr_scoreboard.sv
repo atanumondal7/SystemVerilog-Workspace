@@ -13,7 +13,8 @@ uvm_analysis_imp_act #(addr_item, addr_scoreboard) act_imp;
 
 addr_item exp_items[$];
 
-integer pass_count, fail_count;
+integer pass_count = 0;
+integer fail_count = 0;
 
 function new(string name, uvm_component parent);
 super.new(name, parent);
@@ -34,13 +35,13 @@ return;
 end
 
 exp = exp_items.pop_front();
-if(exp.verdict === act.verdict && exp.score === act.verdict) begin
-`uvm_info("SB", $sformatf("[SUCCESS] verdict=%s, score=%0d", (exp.verdict == 2'd0) ? "NO_MATCH" : ((exp.verdict == 2'd2) ? "MATCH" : "REVIEW"), exp.score), UVM_LOW)
+if(exp.verdict === act.verdict && exp.score === act.score) begin
+`uvm_info("SB", $sformatf("[SUCCESS] verdict=%0s, score=%0d", (exp.verdict == 2'd0) ? "NO_MATCH" : ((exp.verdict == 2'd2) ? "MATCH" : "REVIEW"), exp.score), UVM_LOW)
 pass_count++;
 end
 
 else begin
-`uvm_error("SB", $sformatf("[MISMATCH] Exp: verdict=%s, score=%0d | Got: verdict=%s, score=%0d", (exp.verdict == 2'd0) ? "NO_MATCH" : ((exp.verdict == 2'd2) ? "MATCH" : "REVIEW"), exp.score, (act.verdict == 2'd0) ? "NO_MATCH" : ((act.verdict == 2'd2) ? "MATCH" : "REVIEW"), act.score))
+`uvm_error("SB", $sformatf("[MISMATCH] Exp: verdict=%0s, score=%0d | Got: verdict=%0s, score=%0d", (exp.verdict == 2'd0) ? "NO_MATCH" : ((exp.verdict == 2'd2) ? "MATCH" : "REVIEW"), exp.score, (act.verdict == 2'd0) ? "NO_MATCH" : ((act.verdict == 2'd2) ? "MATCH" : "REVIEW"), act.score))
 fail_count++;
 end
 
@@ -48,7 +49,7 @@ endfunction
 
 function void report_phase(uvm_phase phase);
 super.report_phase(phase);
-`uvm_info("SB", ">>>> SUMMARY <<<<", UVM_LOW)
+`uvm_info("SB", "======== SUMMARY ========", UVM_LOW)
 `uvm_info("SB", $sformatf("PASS = %0d | FAIL = %0d", pass_count, fail_count), UVM_LOW)
 endfunction
 

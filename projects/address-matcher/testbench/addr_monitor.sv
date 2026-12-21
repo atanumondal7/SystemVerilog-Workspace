@@ -15,7 +15,7 @@ endfunction
 function void build_phase(uvm_phase phase);
 super.build_phase(phase);
 item_collected_port = new("item_collected_port", this);
-if(!uvm_config_db#(virtual uart_if)::get(this, "", "vif", vif)) begin
+if(!uvm_config_db#(virtual addr_if)::get(this, "", "vif", vif)) begin
 `uvm_fatal("MON", "Could not find virtual interface handles")
 end
 endfunction
@@ -24,6 +24,7 @@ task run_phase(uvm_phase phase);
 addr_item item;
 
 forever begin
+@(vif.cb);
 @(vif.cb);
 
 item = addr_item::type_id::create("item");
