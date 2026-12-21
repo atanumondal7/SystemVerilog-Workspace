@@ -1,0 +1,30 @@
+ UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test addr_test...
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 15000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=MATCH, score=4
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 35000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=MATCH, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 55000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=NO_MATCH, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 75000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=REVIEW, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 95000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=REVIEW, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 115000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=REVIEW, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 135000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=NO_MATCH, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 155000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=NO_MATCH, score=3
+# UVM_INFO ../testbench/addr_scoreboard.sv(39) @ 175000: uvm_test_top.env.scoreboard [SB] [SUCCESS] verdict=NO_MATCH, score=1
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 175100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../testbench/addr_scoreboard.sv(52) @ 175100: uvm_test_top.env.scoreboard [SB] ======== SUMMARY ========
+# UVM_INFO ../testbench/addr_scoreboard.sv(53) @ 175100: uvm_test_top.env.scoreboard [SB] PASS = 9 | FAIL = 0
+#
+# --- UVM Report Summary ---
+#
+# ** Report counts by severity
+# UVM_INFO :   15
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]    11
+# [TEST_DONE]     1
+# ** Note: $finish    : C:/altera/25.1std/questa_fse/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 175100 ps  Iteration: 54  Instance: /addr_tb_top
