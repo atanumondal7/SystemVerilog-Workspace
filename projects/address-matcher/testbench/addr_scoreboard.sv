@@ -1,6 +1,9 @@
 `ifndef ADDR_SCOREBOARD_SV
 `define ADDR_SCOREBOARD_SV
 
+`uvm_analysis_imp_decl(_exp)
+`uvm_analysis_imp_decl(_act)
+
 class addr_scoreboard extends uvm_scoreboard;
 
 `uvm_component_utils(addr_scoreboard)
@@ -14,11 +17,12 @@ integer pass_count, fail_count;
 
 function new(string name, uvm_component parent);
 super.new(name, parent);
-analysis_imp = new("analysis_imp", this);
+exp_imp = new("exp_imp", this);
+act_imp = new("act_imp", this);
 endfunction
 
 function void write_exp(addr_item t);
-exp_items.push_back(item);
+exp_items.push_back(t);
 endfunction
 
 function void write_act(addr_item act);

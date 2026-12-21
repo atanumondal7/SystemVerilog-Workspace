@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module addr_matcher #(
+module addr_match #(
 parameter int CTRY_W = 10,
 parameter int POSTAL_W = 20,
 parameter int ID_W = 16,

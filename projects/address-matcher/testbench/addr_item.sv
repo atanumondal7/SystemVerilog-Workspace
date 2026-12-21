@@ -1,5 +1,5 @@
-`ifndef `ADDR_ITEM_SV`
-`define `ADDR_ITEM_SV`
+`ifndef ADDR_ITEM_SV
+`define ADDR_ITEM_SV
 
 class addr_item extends uvm_sequence_item;
 
@@ -11,7 +11,7 @@ logic has_unit_a, has_unit_b;
 logic [1:0] verdict;
 logic [2:0] score;
 
-function new(string name)
+function new(string name = "addr_item");
 super.new(name);
 endfunction
 

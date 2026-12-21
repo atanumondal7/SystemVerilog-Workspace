@@ -1,7 +1,7 @@
 `ifndef ADDR_DRIVER_SV
 `define ADDR_DRIVER_SV
 
-class addr_driver extends uvm_driver;
+class addr_driver extends uvm_driver #(addr_item);
 
 `uvm_component_utils(addr_driver)
 virtual addr_if vif;

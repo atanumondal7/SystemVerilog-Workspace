@@ -1,7 +1,9 @@
 `ifndef ADDR_INTERFACE_SV
 `define ADDR_INTERFACE_SV
 
-interface addr_if(logic clk)
+import addr_pkg::*;
+
+interface addr_if(input logic clk);
 
 logic [CTRY_W-1:0] ctry_a, ctry_b;
 logic [POSTAL_W-1:0] postal_a, postal_b;
@@ -11,7 +13,7 @@ logic has_unit_a, has_unit_b;
 logic [1:0] verdict;
 logic [2:0] score;
 
-clocking cb @(posedge clk)
+clocking cb @(posedge clk);
 default input #1 output #1;
 output ctry_a;
 output ctry_b;

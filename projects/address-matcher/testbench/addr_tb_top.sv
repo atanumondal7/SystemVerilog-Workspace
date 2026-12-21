@@ -13,18 +13,18 @@ always #5 clk = ~clk;
 addr_if vif(clk);
 
 addr_match #(.CTRY_W(CTRY_W), .POSTAL_W(POSTAL_W), .ID_W(ID_W), .UNIT_W(UNIT_W)) dut (
-.ctry_a(ctry_a),
-.ctry_b(ctry_b),
-.postal_a(postal_a),
-.postal_b(postal_b),
-.street_a(street_a),
-.street_b(street_b),
-.unit_a(unit_a),
-.unit_b(unit_b),
-.has_unit_a(has_unit_a),
-.has_unit_b(has_unit_b),
-.verdict(verdict),
-.score(score)
+.ctry_a(vif.ctry_a),
+.ctry_b(vif.ctry_b),
+.postal_a(vif.postal_a),
+.postal_b(vif.postal_b),
+.street_a(vif.street_a),
+.street_b(vif.street_b),
+.unit_a(vif.unit_a),
+.unit_b(vif.unit_b),
+.has_unit_a(vif.has_unit_a),
+.has_unit_b(vif.has_unit_b),
+.verdict(vif.verdict),
+.score(vif.score)
 );
 
 initial begin
